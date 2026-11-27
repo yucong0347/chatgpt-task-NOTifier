@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'local.taskfloat'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'local.taskfloat'
+        minSdk 26
+        targetSdk 34
+        versionCode 3
+        versionName '0.3'
+    }
+}

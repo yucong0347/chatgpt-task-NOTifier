@@ -1,0 +1,4 @@
+{
+  "rules": [],
+  "instructions": "诊断后填写实际观察到的状态按钮 id/name/state；不要按聊天正文、侧栏历史任务或通用允许按钮匹配。state 可为 running、waiting、completed。"
+}
