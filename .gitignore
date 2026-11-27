@@ -1,0 +1,12 @@
+__pycache__/
+bin/
+obj/
+observer-native/
+*.pyc
+.pairing-token
+rules.json
+local.properties
+.gradle/
+build/
+*.apk
+*.jks
